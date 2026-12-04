@@ -13,3 +13,23 @@ PORT=3001
 ```
 ## instalar dependencias
 `npm install`
+
+> [!IMPORTANT]
+> REVISAR EL SQL Y LA BD DE LA MAESTRA PARA HACER LAS APIS
+
+### Ejemplo api get adopciones
+```javascript
+app.get('/adopciones', async (req, res) => {
+  try {
+    const pool = await poolPromise;
+    const result = await pool.request().query(`
+      SELECT ad.IdAdopcion, an.Nombre AS Animal, CONCAT(p.Nombre,' ',p.ApellidoPaterno) AS Adoptante,
+             ad.FechaSolicitud, ad.FechaResolucion, ad.EstadoAdopcion, ad.Observaciones
+      FROM Adopciones ad
+      JOIN Animales an   ON an.IdAnimal = ad.IdAnimal
+      JOIN Adoptantes p  ON p.IdAdoptante = ad.IdAdoptante
+      ORDER BY ad.IdAdopcion DESC`);
+    res.json({ datos: result.recordset });
+  } catch (err) { manejarError(res, err); }
+});
+```
