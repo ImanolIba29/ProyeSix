@@ -1,0 +1,59 @@
+/* =========================================================
+   BASE PARA ESTILOS - Refugio de Mascotas
+   Aquí van tus estilos. Los selectores ya existen en
+   index.html y app.js; solo falta darles diseño.
+   ========================================================= */
+
+/* ---------- Página ---------- */
+body {}
+header {}
+header h1 {}
+main {}
+section {}
+section h2 {}
+
+/* ---------- Formularios (animales y adopciones) ---------- */
+.formulario {}
+.formulario h3 {}
+.campo {}               /* cada label + input / select / textarea */
+label {}
+input {}
+select {}
+textarea {}
+.form-buttons {}        /* contenedor de los botones del formulario */
+button {}
+
+/* ---------- Filtros de la consulta dinámica ---------- */
+.filtros {}
+.filtros h3 {}
+
+/* ---------- Listas de tarjetas (las crea app.js) ---------- */
+.lista {}               /* contenedor de #animales y de #adopciones */
+.vacio {}               /* mensaje cuando no hay resultados */
+
+.animal {}              /* tarjeta de un animal */
+.adopcion {}            /* tarjeta de una adopción */
+.animal h3, .adopcion h3 {}
+.animal p, .adopcion p {}
+.card-buttons {}        /* botones dentro de cada tarjeta */
+.card-buttons button {}
+.card-buttons .delete {}   /* botón rojo: Eliminar / Cancelar */
+
+/* ---------- Etiqueta de estado (span.estado + nombre del estado) ----------
+   Animales:   DISPONIBLE, RESERVADO, ADOPTADO, EN-TRATAMIENTO,
+               CUARENTENA, OBSERVACION, FALLECIDO
+   Adopciones: SOLICITADA, APROBADA, RECHAZADA, CANCELADA, ENTREGADA
+   ------------------------------------------------------------------------ */
+.estado {}
+.DISPONIBLE {}
+.RESERVADO {}
+.ADOPTADO {}
+.EN-TRATAMIENTO {}
+.CUARENTENA {}
+.OBSERVACION {}
+.FALLECIDO {}
+.SOLICITADA {}
+.APROBADA {}
+.RECHAZADA {}
+.CANCELADA {}
+.ENTREGADA {}
