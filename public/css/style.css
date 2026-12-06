@@ -25,9 +25,11 @@ html {
    margin: 0;
    height: 100%;
 }
-*{
+
+* {
    box-sizing: border-box;
 }
+
 body {
    font-family: 'Inter', sans-serif;
    background-color: #f5f5f5;
@@ -36,25 +38,32 @@ body {
    margin: 0;
    display: flow-root;
 }
-h1, h2, h3 {
-  font-family: 'Nunito', sans-serif;
+
+h1,
+h2,
+h3 {
+   font-family: 'Nunito', sans-serif;
 }
+
 header {
    background-color: #D4A017;
    margin: 0;
 }
+
 header h1 {
    margin: 0;
    padding: 16px 20px;
    color: var(--cafe);
    font-size: 1.6rem;
 }
+
 main {
    padding: 20px;
    margin: 0;
    max-width: 1100px;
    margin-inline: auto;
 }
+
 section {
    background-color: #F5E3A1;
    margin: 0;
@@ -62,6 +71,7 @@ section {
    margin-bottom: 10px;
    border-radius: 10px;
 }
+
 section h2 {
    margin: 0 0 16px;
    color: var(--cafe);
@@ -81,26 +91,33 @@ section h2 {
    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
    gap: 12px 16px;
 }
+
 .formulario h3 {
    grid-column: 1 / -1;
    margin: 0;
    color: var(--oro-oscuro);
    font-size: 1.1rem;
 }
+
 .campo {
    display: flex;
    flex-direction: column;
    gap: 4px;
 }
+
 .campo:has(textarea) {
    grid-column: 1 / -1;
 }
+
 label {
    font-size: 0.85rem;
    font-weight: 500;
    color: var(--cafe-suave);
 }
-input, select, textarea {
+
+input,
+select,
+textarea {
    font-family: inherit;
    font-size: 0.95rem;
    color: var(--cafe);
@@ -111,15 +128,20 @@ input, select, textarea {
    width: 100%;
    transition: border-color 0.15s, box-shadow 0.15s;
 }
-input:focus, select:focus, textarea:focus {
+
+input:focus,
+select:focus,
+textarea:focus {
    outline: none;
    border-color: var(--oro);
    box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.25);
 }
+
 textarea {
    min-height: 80px;
    resize: vertical;
 }
+
 .form-buttons {
    grid-column: 1 / -1;
    display: flex;
@@ -127,6 +149,7 @@ textarea {
    gap: 10px;
    margin-top: 4px;
 }
+
 button {
    font-family: inherit;
    font-size: 0.95rem;
@@ -139,24 +162,29 @@ button {
    cursor: pointer;
    transition: background-color 0.15s, transform 0.1s;
 }
+
 button:hover {
    background-color: var(--oro-oscuro);
    border-color: var(--oro-oscuro);
    color: var(--blanco);
 }
+
 button:active {
    transform: scale(0.98);
 }
+
 button:focus-visible {
    outline: 3px solid rgba(212, 160, 23, 0.45);
    outline-offset: 2px;
 }
+
 button[type="reset"],
 button.secundario {
    background-color: transparent;
    color: var(--oro-oscuro);
    border: 1px solid var(--oro);
 }
+
 button[type="reset"]:hover,
 button.secundario:hover {
    background-color: var(--oro-claro);
@@ -174,6 +202,7 @@ button.secundario:hover {
    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
    gap: 12px 16px;
 }
+
 .filtros h3 {
    grid-column: 1 / -1;
    margin: 0;
@@ -187,6 +216,7 @@ button.secundario:hover {
    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
    gap: 14px;
 }
+
 .vacio {
    grid-column: 1 / -1;
    text-align: center;
@@ -208,36 +238,45 @@ button.secundario:hover {
    gap: 4px;
    transition: border-color 0.15s, transform 0.15s;
 }
+
 .animal:hover,
 .adopcion:hover {
    border-color: var(--oro);
    transform: translateY(-2px);
 }
-.animal h3, .adopcion h3 {
+
+.animal h3,
+.adopcion h3 {
    margin: 0 0 4px;
    font-size: 1.1rem;
    color: var(--cafe);
 }
-.animal p, .adopcion p {
+
+.animal p,
+.adopcion p {
    margin: 0;
    font-size: 0.9rem;
    color: var(--cafe-suave);
 }
+
 .card-buttons {
    display: flex;
    flex-wrap: wrap;
    gap: 8px;
    margin-top: 10px;
 }
+
 .card-buttons button {
    font-size: 0.85rem;
    padding: 6px 12px;
 }
+
 .card-buttons .delete {
    background-color: var(--rojo);
    border-color: var(--rojo);
    color: var(--blanco);
 }
+
 .card-buttons .delete:hover {
    background-color: var(--rojo-oscuro);
    border-color: var(--rojo-oscuro);
@@ -255,17 +294,65 @@ button.secundario:hover {
    background-color: #ECE8DD;
    color: #5A5340;
 }
+
 /* Animales */
-.DISPONIBLE     { background-color: #E3F1DC; color: #27500A; }
-.RESERVADO      { background-color: var(--oro-claro); color: #6B4E00; }
-.ADOPTADO       { background-color: #ECE8DD; color: #5A5340; }
-.EN-TRATAMIENTO { background-color: #FAECE7; color: #712B13; }
-.CUARENTENA     { background-color: #FAEEDA; color: #633806; }
-.OBSERVACION    { background-color: #E6F1FB; color: #0C447C; }
-.FALLECIDO      { background-color: #D3D1C7; color: #2C2C2A; }
+.DISPONIBLE {
+   background-color: #E3F1DC;
+   color: #27500A;
+}
+
+.RESERVADO {
+   background-color: var(--oro-claro);
+   color: #6B4E00;
+}
+
+.ADOPTADO {
+   background-color: #ECE8DD;
+   color: #5A5340;
+}
+
+.EN-TRATAMIENTO {
+   background-color: #FAECE7;
+   color: #712B13;
+}
+
+.CUARENTENA {
+   background-color: #FAEEDA;
+   color: #633806;
+}
+
+.OBSERVACION {
+   background-color: #E6F1FB;
+   color: #0C447C;
+}
+
+.FALLECIDO {
+   background-color: #D3D1C7;
+   color: #2C2C2A;
+}
+
 /* Adopciones */
-.SOLICITADA     { background-color: var(--oro-claro); color: #6B4E00; }
-.APROBADA       { background-color: #E3F1DC; color: #27500A; }
-.RECHAZADA      { background-color: #FCEBEB; color: #791F1F; }
-.CANCELADA      { background-color: #ECE8DD; color: #5A5340; }
-.ENTREGADA      { background-color: #E1F5EE; color: #085041; }
+.SOLICITADA {
+   background-color: var(--oro-claro);
+   color: #6B4E00;
+}
+
+.APROBADA {
+   background-color: #E3F1DC;
+   color: #27500A;
+}
+
+.RECHAZADA {
+   background-color: #FCEBEB;
+   color: #791F1F;
+}
+
+.CANCELADA {
+   background-color: #ECE8DD;
+   color: #5A5340;
+}
+
+.ENTREGADA {
+   background-color: #E1F5EE;
+   color: #085041;
+}
